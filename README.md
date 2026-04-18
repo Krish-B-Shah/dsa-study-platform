@@ -87,5 +87,5 @@ By default:
 
 ## Contributors
 
-- Krish Shah (@your-handle)
+- Krish Shah (Krish-B-Shah)
 - [Add teammates here]
